@@ -2,15 +2,15 @@
   <img src="./banner.svg" width="100%" alt="Elkin Santiago Bravo, desarrollador web en Nariño, Colombia" />
 </div>
 
-<img align="right" width="150" src="https://github.com/elkinsantiagobravo122-blip.png?size=200" alt="Elkin Santiago Bravo" />
+<p align="center">
+  <img src="https://github.com/elkinsantiagobravo122-blip.png?size=200" width="128" alt="Elkin Santiago Bravo" />
+</p>
 
 ### Hola, soy Elkin.
 
 Desarrollador web en Nariño, Colombia. Construyo aplicaciones ligeras y directas con **JavaScript** y **Node.js**: menos dependencias, menos pasos y una interfaz que se entiende sola.
 
 Me interesa el software que resuelve una cosa bien y no estorba.
-
-<br clear="all" />
 
 ---
 
