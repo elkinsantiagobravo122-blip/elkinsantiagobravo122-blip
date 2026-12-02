@@ -2,7 +2,7 @@
   <img src="./banner.svg" width="100%" alt="Elkin Santiago Bravo, desarrollador web en Nariño, Colombia" />
 </div>
 
-<img align="right" width="150" src="https://avatars.githubusercontent.com/u/226654010?v=4" alt="Elkin Santiago Bravo" />
+<img align="right" width="150" src="https://github.com/elkinsantiagobravo122-blip.png?size=200" alt="Elkin Santiago Bravo" />
 
 ### Hola, soy Elkin.
 
