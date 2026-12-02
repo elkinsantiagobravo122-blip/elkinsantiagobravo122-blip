@@ -16,9 +16,6 @@ Me interesa el software que resuelve una cosa bien y no estorba.
 
 ### Proyectos
 
-**pinta conmigo** — Directorio gratuito para artistas digitales. Se publica sin cuenta y sin comisiones, y el contacto llega directo por WhatsApp. En producción, con Node.js sin dependencias y Firestore como almacén.
-[Ver el sitio](https://pinta-conmigo.onrender.com) · [Código](https://github.com/elkinsantiagobravo122-blip/pinta-conmigo)
-
 **Clínica Vida y Salud** — Software de gestión de pacientes para clínicas.
 [HTML, CSS y JavaScript](https://github.com/elkinsantiagobravo122-blip/clinica-vida-y-salud)
 
